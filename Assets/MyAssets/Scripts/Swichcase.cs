@@ -1,18 +1,12 @@
 using Unity.VisualScripting;
+using Unity.VisualScripting.FullSerializer;
 using UnityEngine;
+using UnityEngine.InputSystem.Interactions;
 
 public class Swichcase : MonoBehaviour
 {
     [SerializeField] int currentHP = 10;
     // static aray, word 1 maal in lengte opgesteld en veranderd normaal niet meer.
-    [SerializeField] int[] hplijst = new int[9];
-
-    void Start()
-    {
-        /* hplijst [0] = 10;
-        hplijst [1] = 20;
-        hplijst [2] = 30;*/
-    }
 
     void Update()
     {

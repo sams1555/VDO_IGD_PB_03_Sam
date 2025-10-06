@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem.Controls;
 
 public class PlayerControler : MonoBehaviour
 {
@@ -17,7 +18,8 @@ public class PlayerControler : MonoBehaviour
     {
         float hDirection = Input.GetAxisRaw("Horizontal");
         float vDirection = Input.GetAxisRaw("Vertical");
-
+        transform.Translate(transform.right * hDirection * speed * Time.deltaTime);
+        transform.Translate(transform.forward * vDirection * speed * Time.deltaTime);
         print($"x:(hDiretion), y:(vDirection)");
     }
 }
